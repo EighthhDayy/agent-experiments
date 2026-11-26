@@ -1,0 +1,81 @@
+{
+  "original_prompt": "帮我画一个 AGI 实现以后程序员的工作场景",
+  "rewrite": {
+    "prompt": "masterpiece, best quality, highly detailed, a relaxed programmer sitting in a futuristic minimalist office, leaning back in an ergonomic chair, sipping coffee, calmly supervising, dozens of translucent holographic screens floating in the air, streams of glowing code being written autonomously by AI agents, a sleek humanoid robot assistant working at a terminal, neural network visualization hologram, large panoramic window with neon-lit futuristic city skyline at dusk, soft ambient blue and cyan lighting, volumetric light, cinematic lighting, sci-fi concept art, digital painting, wide shot, depth of field, clean composition, calm and leisurely atmosphere, sense of advanced technology",
+    "negative_prompt": "lowres, worst quality, bad anatomy, bad hands, extra fingers, missing fingers, deformed, blurry, out of focus, watermark, text, signature, logo, jpeg artifacts, cropped, cluttered, messy composition, oversaturated",
+    "style_notes": "将「AGI 实现后的程序员」诠释为从亲手写代码转变为监督者角色：人物悠闲喝咖啡，加入全息代码屏、AI 自动写代码、机器人助手等元素体现 AGI 接管工作；用赛博城市窗景和蓝青色电影光营造未来感，风格定为科幻概念艺术插画。"
+  },
+  "image_prompt": "masterpiece, best quality, highly detailed, a relaxed programmer sitting in a futuristic minimalist office, leaning back in an ergonomic chair, sipping coffee, calmly supervising, dozens of translucent holographic screens floating in the air, streams of glowing code being written autonomously by AI agents, a sleek humanoid robot assistant working at a terminal, neural network visualization hologram, large panoramic window with neon-lit futuristic city skyline at dusk, soft ambient blue and cyan lighting, volumetric light, cinematic lighting, sci-fi concept art, digital painting, wide shot, depth of field, clean composition, calm and leisurely atmosphere, sense of advanced technology\nAvoid: lowres, worst quality, bad anatomy, bad hands, extra fingers, missing fingers, deformed, blurry, out of focus, watermark, text, signature, logo, jpeg artifacts, cropped, cluttered, messy composition, oversaturated",
+  "rewrite_call": {
+    "call_id": "6653c6e0ad8d",
+    "provider": "moonshot",
+    "model": "kimi-k3",
+    "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+    "started_at": "2026-11-26T13:03:05.615161+00:00",
+    "finished_at": "2026-11-26T13:03:30.945917+00:00",
+    "latency_ms": 25330.7,
+    "status": "ok",
+    "request": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是 Stable Diffusion 风格的文生图提示词专家。用户会给你一句口语化的中文需求，\n你需要把它改写成经典文生图模型（如 Stable Diffusion / FLUX）能消化的提示词。\n\n要求：\n1. prompt 字段：逗号分隔的英文 tag，先主体后细节，包含质量词\n   （如 masterpiece, best quality, highly detailed），必要时包含画风、构图、光线、情绪词。\n2. negative_prompt 字段：逗号分隔的英文负面提示词（如 lowres, bad anatomy, blurry, watermark, text 等）。\n3. style_notes 字段：一句中文，说明你这次改写做了哪些关键增补/取舍。\n4. 只输出一个 JSON 对象，不要输出任何其他文字。格式：\n{\"prompt\": \"...\", \"negative_prompt\": \"...\", \"style_notes\": \"...\"}\n"
+        },
+        {
+          "role": "user",
+          "content": "帮我画一个 AGI 实现以后程序员的工作场景"
+        }
+      ]
+    },
+    "response_id": "chatcmpl-d6f63be3-23ff-926a-b97f-081e6f746587",
+    "usage": {
+      "completion_tokens": 738,
+      "prompt_tokens": 284,
+      "total_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": 0,
+        "cached_tokens": 256
+      },
+      "cached_tokens": 256
+    },
+    "error": null,
+    "raw_output": "{\"prompt\": \"masterpiece, best quality, highly detailed, a relaxed programmer sitting in a futuristic minimalist office, leaning back in an ergonomic chair, sipping coffee, calmly supervising, dozens of translucent holographic screens floating in the air, streams of glowing code being written autonomously by AI agents, a sleek humanoid robot assistant working at a terminal, neural network visualization hologram, large panoramic window with neon-lit futuristic city skyline at dusk, soft ambient blue and cyan lighting, volumetric light, cinematic lighting, sci-fi concept art, digital painting, wide shot, depth of field, clean composition, calm and leisurely atmosphere, sense of advanced technology\", \"negative_prompt\": \"lowres, worst quality, bad anatomy, bad hands, extra fingers, missing fingers, deformed, blurry, out of focus, watermark, text, signature, logo, jpeg artifacts, cropped, cluttered, messy composition, oversaturated\", \"style_notes\": \"将「AGI 实现后的程序员」诠释为从亲手写代码转变为监督者角色：人物悠闲喝咖啡，加入全息代码屏、AI 自动写代码、机器人助手等元素体现 AGI 接管工作；用赛博城市窗景和蓝青色电影光营造未来感，风格定为科幻概念艺术插画。\"}"
+  },
+  "image_call": {
+    "call_id": "01feb81abfe5",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "endpoint": "https://api.openai.com/v1/images/generations",
+    "started_at": "2026-11-26T13:03:30.946081+00:00",
+    "finished_at": "2026-11-26T13:04:17.633633+00:00",
+    "latency_ms": 46687.6,
+    "status": "ok",
+    "request": {
+      "prompt": "masterpiece, best quality, highly detailed, a relaxed programmer sitting in a futuristic minimalist office, leaning back in an ergonomic chair, sipping coffee, calmly supervising, dozens of translucent holographic screens floating in the air, streams of glowing code being written autonomously by AI agents, a sleek humanoid robot assistant working at a terminal, neural network visualization hologram, large panoramic window with neon-lit futuristic city skyline at dusk, soft ambient blue and cyan lighting, volumetric light, cinematic lighting, sci-fi concept art, digital painting, wide shot, depth of field, clean composition, calm and leisurely atmosphere, sense of advanced technology\nAvoid: lowres, worst quality, bad anatomy, bad hands, extra fingers, missing fingers, deformed, blurry, out of focus, watermark, text, signature, logo, jpeg artifacts, cropped, cluttered, messy composition, oversaturated",
+      "size": "1024x1024",
+      "n": 1
+    },
+    "response_id": "1795698237",
+    "usage": {
+      "input_tokens": 182,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 182
+      },
+      "output_tokens": 781,
+      "total_tokens": 963,
+      "output_tokens_details": {
+        "image_tokens": 781,
+        "text_tokens": 0
+      }
+    },
+    "error": null
+  }
+}
