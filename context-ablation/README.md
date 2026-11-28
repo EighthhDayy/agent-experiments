@@ -1,4 +1,4 @@
-Chinese Version:
+## Chinese Version:
 
 ## 1. 实验设计
 
@@ -14,7 +14,7 @@ Chinese Version:
 
 ## 2. 消融实验（模型为GPT-4o ）
 
-**用户输入：** 请调用计算器计算 (125 + 375) * 8，并给出结果。
+**User：** 请调用计算器计算 (125 + 375) * 8，并给出结果。
 
 最大迭代次数设置为 10。
 
@@ -36,7 +36,7 @@ Chinese Version:
 
 ## 3. Kimi K3 补充实验
 
-**用户输入：** 将四个季度不同币种的收入统一转换为美元，计算总收入和平均季度收入。
+**User：** 将四个季度不同币种的收入统一转换为美元，计算总收入和平均季度收入。
 
 | 指标 | full | no_reasoning |
 |---|---:|---:|
@@ -71,7 +71,8 @@ Chinese Version:
 
 
 
-English Version:
+
+## English Version:
 
 ## 1. Experimental Design
 
@@ -87,7 +88,7 @@ Five experimental groups were established: one baseline group retaining the comp
 
 ## 2. Ablation Experiment (GPT-4o)
 
-**User Input:** Use the calculator to compute (125 + 375) * 8 and provide the result.
+**User:** Use the calculator to compute (125 + 375) * 8 and provide the result.
 
 The maximum number of iterations was set to 10.
 
@@ -110,7 +111,7 @@ The agent functions normally under the complete baseline.
 
 ## 3. Follow-up Experiment (Kimi K3)
 
-**User Input:** Convert revenue from four quarters, denominated in different currencies, into USD, and calculate the total revenue and average quarterly revenue.
+**User:** Convert revenue from four quarters, denominated in different currencies, into USD, and calculate the total revenue and average quarterly revenue.
 
 | Metric | full | no_reasoning |
 |---|---:|---:|
