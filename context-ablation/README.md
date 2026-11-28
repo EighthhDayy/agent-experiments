@@ -1,4 +1,4 @@
-## Chinese Version:
+## Chinese Version
 
 ## 1. 实验设计
 
@@ -72,7 +72,7 @@
 
 
 
-## English Version:
+## English Version
 
 ## 1. Experimental Design
 
