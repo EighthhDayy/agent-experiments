@@ -1,4 +1,4 @@
-Chinese Vsrsion:
+Chinese Version:
 
 ## 1. 实验设计
 
